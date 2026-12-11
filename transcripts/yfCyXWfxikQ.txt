@@ -1,0 +1,81 @@
+I'm going to show you how Upwork's giving 90% of the jobs to 1% of the freelancers and agencies.
+So if you want to get more jobs and make more money, watch this video. We've been on Upwork
+for four years. We've generated over a million dollars. We've did half a million dollars this
+year alone. And this is how we're getting clients for our agencies, even in new accounts. Upwork has
+an internal recommendation and ranking system. And today I'm going to show you how it works
+and how you can leverage it to your advantage. If you didn't know yet, Upwork has internal
+algorithms that it uses to recommend freelancers to agencies whenever they make a job post. And
+they also have a ranking system for the proposals once they are sent. Problem is that most people
+don't know how it works, neither clients nor freelancers. And Upwork is continuously changing
+it. There's three key topics you need to understand that we're going to break down in this video.
+First one is the Upwork job creation system. Then we have the freelancer recommendation
+algorithm. And last but not least, we have the proposals and how they look for a client. So
+without further ado, I'm going to go into my computer and show you how all of this works.
+Going into the first thing we want to take a look at is creating a job post as if we were a client
+looking for you, the talent. So we're just going to come over here, post a job. You have to do this
+in a client account. You have a client and you have agency or freelancer. Come over here, post a job.
+It's going to give you pretty much the same results, but most people are going to go here.
+And let's say I'm looking for a game developer for Unity, for example. And you can see here,
+there's three recommendations on job categories that Upwork is giving me. And this is what clients
+are going to see and they're going to choose based on whatever Upwork is recommending. I'm going to
+give you another example for game design, which now I'm getting video game development, graphic
+design illustration. But there's actually a category that is specific for this, which is
+game art. We have game art here. So this would be probably a better category for this work, but
+it's not even showing up in here. So as you can see, Upwork is just going to give it what they
+think is best and clients for one, maybe sometimes they don't even know what they're looking for.
+But even if they do, they don't necessarily know what categories and skills Upwork has because
+it's a platform in its own. It's changing all the time. So they might just not be aware of how
+this works because most people aren't going into detail on how the algorithm works as we are because
+we want to win at the game. We're looking for jobs. Clients aren't looking to make the perfect
+job description. If you come over and go for skills, you're going to see in this case, if it's
+video game development, these are the top skills that Upwork is recommending to clients. They can
+search here, for example, for game design, that's a skill in itself. But what you're going to see
+most of these are going to be recommended based on the keywords that are on the contract title,
+which was the step before, and the job category. And so based off of this, the clients is most
+likely just going to choose wherever they get recommended that they think is going to be the
+best fit to choose this graphic design and game development, whatever it may be. And there's all
+of these different skills that are shown up here. And you want to take note of all of these ones
+because some clients are going to open these tabs up, and they're going to choose whatever
+they think is the most relevant. So maybe they come over to game engines and see they want
+Unreal Engine. If they come to deliverables, you can see game design document or game prototype.
+So you want to take note of all of these skills, because these are going to be extremely useful
+on the search for jobs, but also so you know which skills you should include in your profile,
+so that you're going to rank higher and have a higher match rate. So now we're going to get
+into step number two, which is seeing what does the freelance recommendations look like,
+because Upwork is going to rank freelancers so that you can invite them to your job,
+and you want to be on top of this suggestions. I'm going to walk you through what it looks like
+in one of our other job posts here. You can see invite freelancers is for a Unity developer.
+And we can see on top we have boosted profile, boosted profile, boosted profile. So these are
+all paying to be on top here. But as you can see, as we scroll down, we have this guy with 10k earned,
+this one with 1k, 1k, 3k, 30k. So as you can see, the order isn't by how much money they have earned
+on Upwork yet. That's not even the thing that matters the most. Even guys that don't have that
+much money earned, this guy only has 1k, and he's showing up in second place. What is the reason why
+he's showing up? Top 7 relevant skills to the job post that we've made, as well as the Unity jobs
+that he's completed on Upwork with the skills we are targeting. If we keep scrolling down,
+you're going to see some guys with more earnings than others, this one 60k. So for example, this
+guy has 60k, 28k in Unity projects, and still not showing up on top. So there's a lot of different
+things that play into the recommendation system and matching the skills that you have on your
+profile with the keywords that you have in your profile spread out, whether it's be on the description
+of your profile or on your portfolio items or your past employment history, these are all going to
+account towards your ranking. Now we're going into step number three, which is how does it look like
+when you have the proposals already as a client? Everybody is applied to the job, how is Upwork
+prioritizing these different proposals? And to walk you through that, I'm going to give you another
+example from one of our job posts. We have 54 new proposals for this specific job post.
+So at the top, we're always going to have the boosted proposals. And this doesn't really matter
+because it doesn't make any difference if you have skills. It doesn't matter from the perspective of
+the person that is hiring you. But when it comes to the algorithm, it doesn't make any difference
+because you get on top here by paying more than other people. That's the only thing that matters.
+The juicy part starts here. And if we are to look at the best matches, one of them
+60K, but the other is 2K, 300K, 40K, 60K. So it's not just the people that have the most earnings.
+So this should tell you that so long as you optimize your profile and you have a match on the
+skills, you're going to be showing up higher on the proposals. Now that you know all of this,
+I'm going to break down how you can use it to get more clients. Step number one would be to
+create a few job posts for your specific niche and usual services that you provide. You want to
+take note of what categories and skills is Upwork recommending to clients and take note of all of
+this so that you can go and search your perfect jobs in the future. And the second step will be to
+optimize your profile with the skills keywords that you found in your research so that once
+clients are making job posts and looking for you, they're going to find you instead of your
+competitors. If you want a tutorial on the key things that we focus on to optimize our profiles
+to rank higher, comment tutorial below and I'll upload it next week. If this video is live already,
+I'll just link it somewhere in here. Subscribe with the notifications on so you know whenever I drop
+these videos.

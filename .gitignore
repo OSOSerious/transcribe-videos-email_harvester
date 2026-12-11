@@ -1,0 +1,8 @@
+# runtime artifacts
+.venv/
+.browser_profile/
+.goldsmith/
+.trash/
+audio/
+pipeline.log
+*.whisper.log

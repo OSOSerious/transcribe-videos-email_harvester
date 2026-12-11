@@ -1,0 +1,7 @@
+2026-12-10 19:28:33 | /Users/oso/transcribe-videoss/audio/UCMHIWgPt2FliMIQ7uBucExA.info.json -> /Users/oso/transcribe-videoss/.trash/audio/UCMHIWgPt2FliMIQ7uBucExA.info.json
+2026-12-10 19:28:33 | /Users/oso/transcribe-videoss/audio/UCMHIWgPt2FliMIQ7uBucExA.jpg -> /Users/oso/transcribe-videoss/.trash/audio/UCMHIWgPt2FliMIQ7uBucExA.jpg
+2026-12-11 08:38:22 | /Users/oso/transcribe-videoss/fiv_dump.html -> /Users/oso/transcribe-videoss/.trash/fiv_dump.html
+2026-12-11 08:38:22 | /Users/oso/transcribe-videoss/fiv_dump2.html -> /Users/oso/transcribe-videoss/.trash/fiv_dump2.html
+2026-12-11 08:38:22 | /Users/oso/transcribe-videoss/fiv_dump3.html -> /Users/oso/transcribe-videoss/.trash/fiv_dump3.html
+2026-12-11 08:38:22 | /Users/oso/transcribe-videoss/fiv_dump4.html -> /Users/oso/transcribe-videoss/.trash/fiv_dump4.html
+2026-12-11 08:38:22 | /Users/oso/transcribe-videoss/upwork_test.csv -> /Users/oso/transcribe-videoss/.trash/upwork_test.csv
