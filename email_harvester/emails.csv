@@ -1,0 +1,14 @@
+email,domain,source_url,kind,mx_ok
+yourname@company.com,company.com,https://www.fiverr.com/victorioustudio/do-web-scraping-and-data-mining,published,no
+support@creativelive.com,creativelive.com,https://www.creativelive.com/catalog/photography,published,yes
+sales@digiscorp.com,digiscorp.com,https://digiscorp.com,published,yes
+name@email.com,email.com,https://www.fiverr.com/victorioustudio/do-web-scraping-and-data-mining,published,yes
+contact@creativelive.com,creativelive.com,(pattern guess for creativelive.com),pattern,yes
+hello@creativelive.com,creativelive.com,(pattern guess for creativelive.com),pattern,yes
+info@creativelive.com,creativelive.com,(pattern guess for creativelive.com),pattern,yes
+contact@digiscorp.com,digiscorp.com,(pattern guess for digiscorp.com),pattern,yes
+hello@digiscorp.com,digiscorp.com,(pattern guess for digiscorp.com),pattern,yes
+info@digiscorp.com,digiscorp.com,(pattern guess for digiscorp.com),pattern,yes
+contact@email.com,email.com,(pattern guess for email.com),pattern,yes
+hello@email.com,email.com,(pattern guess for email.com),pattern,yes
+info@email.com,email.com,(pattern guess for email.com),pattern,yes
