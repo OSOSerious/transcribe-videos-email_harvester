@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Transcripts and dumps are data, not code — keep them out of linguist stats
+transcripts/** linguist-documentation
+meta/** linguist-documentation
+docs/** linguist-documentation
+
+# Mix build artifacts
+email_harvester/_build/** linguist-vendored
+email_harvester/deps/** linguist-vendored

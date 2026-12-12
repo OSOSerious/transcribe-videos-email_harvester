@@ -6,3 +6,13 @@
 audio/
 pipeline.log
 *.whisper.log
+
+# generated outputs (regenerate with the CLIs, don't commit)
+email_harvester/emails.csv
+email_harvester/emails_test.csv
+find_emails_test.csv
+
+# mix artifacts (belt-and-suspenders; email_harvester/.gitignore also covers these)
+email_harvester/_build/
+email_harvester/deps/
+erl_crash.dump
